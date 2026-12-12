@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 492" width="540" height="492" role="img" aria-labelledby="title desc">
+  <title id="title">Nine, a 2-tree with a linear quota threshold</title>
+  <desc id="desc">The central triangle has vertices 0, 1, 2. Vertices 3, 4, 5 attach to edges 01, 12, 20. Vertices 6, 7, 8 attach to 03, 14, 25.</desc>
+  <rect width="540" height="492" rx="18" fill="#fbfcfa"/>
+  <polygon points="270,34 483,212 409,85" fill="#fff1d4" stroke="#946019" stroke-linejoin="round" stroke-width="3"/>
+  <polygon points="457,358 196,453 344,453" fill="#fff1d4" stroke="#946019" stroke-linejoin="round" stroke-width="3"/>
+  <polygon points="83,358 131,85 57,212" fill="#fff1d4" stroke="#946019" stroke-linejoin="round" stroke-width="3"/>
+  <polygon points="270,34 457,358 483,212" fill="#ccede7" stroke="#0c6b67" stroke-linejoin="round" stroke-width="3"/>
+  <polygon points="457,358 83,358 196,453" fill="#ccede7" stroke="#0c6b67" stroke-linejoin="round" stroke-width="3"/>
+  <polygon points="83,358 270,34 131,85" fill="#ccede7" stroke="#0c6b67" stroke-linejoin="round" stroke-width="3"/>
+  <polygon points="270,34 457,358 83,358" fill="#e6effb" stroke="#1c3959" stroke-linejoin="round" stroke-width="3"/>
+  <g transform="translate(270 34)"><circle r="19" fill="#1c3959" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">0</text></g>
+  <g transform="translate(457 358)"><circle r="19" fill="#1c3959" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">1</text></g>
+  <g transform="translate(83 358)"><circle r="19" fill="#1c3959" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">2</text></g>
+  <g transform="translate(483 212)"><circle r="19" fill="#0c6b67" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">3</text></g>
+  <g transform="translate(196 453)"><circle r="19" fill="#0c6b67" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">4</text></g>
+  <g transform="translate(131 85)"><circle r="19" fill="#0c6b67" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">5</text></g>
+  <g transform="translate(409 85)"><circle r="19" fill="#946019" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">6</text></g>
+  <g transform="translate(344 453)"><circle r="19" fill="#946019" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">7</text></g>
+  <g transform="translate(57 212)"><circle r="19" fill="#946019" stroke="#fff" stroke-width="2"/><text y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">8</text></g>
+</svg>
